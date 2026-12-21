@@ -40,9 +40,5 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
-temp_auto_push.bat
-temp_interactive_push.bat
 .gitignore
-branch_structure.json
-config.bat
 node_modules
