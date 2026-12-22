@@ -42,3 +42,4 @@ app.*.map.json
 /android/app/release
 .gitignore
 node_modules
+config.bat
